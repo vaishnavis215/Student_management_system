@@ -1,0 +1,7 @@
+{
+    "liveServer.settings.port": 5501,
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar",
+        "c:\\Users\\vaish\\Downloads\\mysql-connector-j-9.4.0\\mysql-connector-j-9.4.0\\mysql-connector-j-9.4.0.jar"
+    ]
+}
